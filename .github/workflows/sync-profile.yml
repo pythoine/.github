@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'suite-pythoine/.github'
+    if: github.repository == 'pythoine/.github'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -30,14 +30,14 @@ jobs:
           trap 'rm -f "$tmp"' EXIT
           curl --fail --silent --show-error --location --retry 3 \
             --max-time 60 \
-            https://raw.githubusercontent.com/suite-pythoine/suite-pythoine/main/README.md \
+            https://raw.githubusercontent.com/pythoine/suite/main/README.md \
             --output "$tmp"
           test -s "$tmp"
           # The source README begins with a centred logo before its title.
           grep -Fqx '# Suite Pythoine' "$tmp"
           # Make the source-relative logo render from the organisation profile.
           sed -i \
-            's|src="suite_pythoine/assets/suite-pythoine-256.png"|src="https://raw.githubusercontent.com/suite-pythoine/suite-pythoine/main/suite_pythoine/assets/suite-pythoine-256.png"|' \
+            's|src="suite_pythoine/assets/suite-pythoine-256.png"|src="https://raw.githubusercontent.com/pythoine/suite/main/suite_pythoine/assets/suite-pythoine-256.png"|' \
             "$tmp"
           mkdir -p profile
           if cmp -s "$tmp" profile/README.md; then
