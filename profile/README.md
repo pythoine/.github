@@ -11,6 +11,9 @@
 Suite Pythoine is a desktop application hub for the **brunonlinespace**
 software family.
 
+> [!IMPORTANT]
+> **Suite Pythoine is being re-written.**
+
 It brings together focused standalone applications, richer workspace
 editions, portable and managed installations, file routing, component
 discovery, and application management in one consistent interface.
@@ -51,6 +54,9 @@ Applications remain free to run independently outside the Suite.
 # Applications
 
 Suite Pythoine brings together independently useful applications from the **brunonlinespace** family. Each keeps its own purpose and can run outside the Suite; the Hub provides shared discovery, installation, management and file routing where supported.
+
+> [!IMPORTANT]
+> **Suite Pythoine is being re-written.**
 
 The index below groups the **current applications and companions** by purpose, following the compact, linked format of the LinSpectacles applet index. Historical catalogue identities are not listed as separate current products.
 
