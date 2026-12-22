@@ -10,7 +10,7 @@ Suite Pythoine is a desktop application hub for the **Pythoine**
 software family. This is a family of document editors, file readers, and small purposeful 
 desktop utilities sharing several interface conventions.
 
-**Current release:** `1.3.7`
+**Current release:** `1.3.9`
 
 **Repository: https://github.com/pythoine/suite**
 
@@ -77,7 +77,12 @@ The index below groups the **current applications and companions** by purpose.
 - **[Abskwondo](https://github.com/pythoine/abskwondo)** — Image metadata removal utility.
 - **[DoDo Pad](https://github.com/pythoine/dodo-pad)** — Live voice-to-pitch, recording and transcription application.
 - **[gitten](https://github.com/pythoine/gitten)** — Lightweight standalone desktop Git client built with Python and PyQt6.
-- **Pystellation (coming soon...)** — A 3D source-network visualiser for exploring Python project strucutre and relationships.
+- **[Pystellation](https://github.com/pythoine/pystellation)** — A 3D source-network visualiser for exploring Python project strucutre and relationships.
+
+### Integrated ecosystems
+
+- **[LinSpectacles](#linspectacles)** — Specialist Linux inspection tools designed around focused sources and focused outputs plus a hub to connect them all.
+- **[Felina Fetcher](#felina-fetcher)** — Modular workbench with several independently installed web harvesting engines.
 
 ---
 
@@ -269,36 +274,28 @@ job in front of the user.
 ## Integrated ecosystems
 
 Suite Pythoine is designed to accommodate a growing collection of
-specialist applications and families.
+specialist applications and families. This includes **LinSpectacles** and **Felina Fetcher**.
 
-This includes **LinSpectacles** and **Felina Fetcher**.
+These families maintain their own independent development and distribution lifecycles, while Suite Pythoine provides a bridge for discovery, installation, and launching across the wider Pythoine ecosystem.
 
 ### LinSpectacles
 > **Expose. Explore. Explain.**
 
-This ecosystem is the Linux inspection family and it is developed as its own
-distinct project family while remaining compatible with the wider Pythoine ecosystem.
+A distinct project family of Linux inspection tools designed around focused sources and focused outputs.
 
-LinSpectacles consists of specialist Linux inspection tools 
-designed around focused sources and focused outputs plus a hub to connect them all.
-
-The family can remain independently developed and distributed while
-Suite Pythoine provides a bridge for discovery, installation and
-launching.
+- **LinSpectacles Hub:** Connects the family into a single place to organise and navigate inspection applets, acting as a coordination layer rather than performing low-level inspection work by itself. It also acts as the component directly compatible with Suite Pythoine.
+- **LinSpectacles Applets:** Standalone specialist tools, each targeting a narrow slice of Linux subsystem with a focused data output. Being standalone, they can be developed and distributed independently while still plugging into the hub for a unified experience.
 
 Repository: **https://github.com/linspectacles**
 
 ### Felina Fetcher
-> [!NOTE]
-> Coming soon...
 
-This is a small collection of specialist tools to fetch internet content designed around
-one common user interface.
+A modular web harvesting workbench for website crawling, media downloading, bookmark analysis, and more.
 
-Each fetch engine does not work on its own, but rather can be used inside the main app
-through a "plug-and-play" system.
+- **Felina Fetcher — UI without built-in harvesting:** On its own, Felina Fetcher has no harvesting functionality, but acts as the graphical shell of independent scrapers. To fetch internet content, it relies on a small collection of specialist harvesting engines that users can mix and match plug-and-play. It also acts as the component directly compatible with Suite Pythoine.
+- **Felina Engines — Capacity without a standalone UI:** The harvesting engines are not designed to be run as standalone programs. Instead, they plug into Felina Fetcher so users can get a unified interface, controls, and workflow, around whichever engine selected for the job.
 
-Repository: *Coming soon...*
+Repository: **https://github.com/brunonlinespace/felina-fetcher**
 
 ---
 
@@ -381,7 +378,7 @@ Copyright © 2026 Bruno G. Machado
 ## License
 
 See the `LICENSE` file included with the source distribution for the
-licence applicable to this repository.
+license applicable to this repository.
 
 Individual applications distributed through or recognised by
 Suite Pythoine may have their own licensing information and remain
@@ -391,7 +388,7 @@ independently maintained sub-projects.
 
 ## Unmissable links
 
-Browse the organisation for individual applets, experiments and source releases:
+Browse the organisation for individual applications, experiments and source releases:
 
 - **Pythoine GitHub: https://github.com/pythoine**
 - **Pythoine Website: https://pythoine.neocities.org**
